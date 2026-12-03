@@ -1,10 +1,10 @@
 Summary:	Mail Watcher plugin for the Xfce panel
 Name:		xfce4-mailwatch-plugin
 Version:	1.4.0
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
-URL:		https://spuriousinterrupt.org/projects/mailwatch
+URL:		https://docs.xfce.org/panel-plugins/xfce4-mailwatch-plugin/start
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-mailwatch-plugin/1.4/xfce4-mailwatch-plugin-%{version}.tar.bz2
 BuildRequires:	meson
 BuildRequires:	make
